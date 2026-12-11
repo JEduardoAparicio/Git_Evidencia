@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SIGS | Sistema Integrador de Gestión de Servicios</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Roboto:wght@500;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles/styles.css" />
+</head>
+<body>
+  <!-- Navbar Responsiva -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary-custom sticky-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="index.html">
+        <i class="bi bi-gear-wide-connected fs-4"></i>
+        <span>SIGS</span>
+      </a>
+      <button class="navbar-toggler touch-target" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Alternar navegación">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+          <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#modulos">Módulos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#solicitud">Solicitar Servicio</a></li>
+          <li class="nav-item mt-2 mt-lg-0">
+            <a class="btn btn-light text-primary fw-semibold touch-target d-inline-flex align-items-center" href="login.html">
+              <i class="bi bi-box-arrow-in-right me-2"></i>Ingresar al Panel
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="inicio" class="hero-section py-5">
+    <div class="container py-lg-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <span class="badge bg-success-custom mb-3 px-3 py-2">Plataforma Web Orientada a Servicios</span>
+          <h1 class="display-5 fw-bold text-dark mb-3">Gestión Centralizada de Servicios Técnicos y Soporte Empresarial</h1>
+          <p class="lead text-secondary mb-4">
+            Registra requerimientos técnicos, asigna especialistas en tiempo real y haz trazabilidad completa de tus órdenes de servicio desde cualquier dispositivo.
+          </p>
+          <div class="d-flex flex-wrap gap-3">
+            <a href="#solicitud" class="btn btn-primary-custom btn-lg touch-target d-inline-flex align-items-center">
+              <i class="bi bi-plus-circle me-2"></i>Crear Solicitud
+            </a>
+            <a href="login.html" class="btn btn-outline-primary btn-lg touch-target d-inline-flex align-items-center">
+              <i class="bi bi-speedometer2 me-2"></i>Ir al Dashboard
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-5">
+          <div class="card border-0 shadow-sm p-4 bg-white">
+            <h2 class="h5 fw-bold mb-3"><i class="bi bi-activity text-primary me-2"></i>Indicadores en Tiempo Real</h2>
+            <div class="row g-3 text-center">
+              <div class="col-6">
+                <div class="p-3 rounded bg-light-custom">
+                  <div class="fs-3 fw-bold text-primary">98.4%</div>
+                  <small class="text-muted">SLA Cumplido</small>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="p-3 rounded bg-light-custom">
+                  <div class="fs-3 fw-bold text-success">&lt; 2h</div>
+                  <small class="text-muted">Tiempo Respuesta</small>
+                </div>
+              </div>
+              <div class="col-12">
+                <div class="p-3 rounded bg-light-custom d-flex justify-content-between align-items-center">
+                  <span class="fw-semibold">Estado del Sistema:</span>
+                  <span class="badge bg-success">Operativo 24/7</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Módulos del Sistema -->
+  <section id="modulos" class="py-5 bg-white">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 class="fw-bold">Módulos Funcionales de SIGS</h2>
+        <p class="text-muted">Componentes diseñados bajo arquitectura modular para soporte técnico y administrativo.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card h-100 card-hover border-0 shadow-sm">
+            <div class="card-body p-4">
+              <div class="icon-box bg-primary-subtle text-primary mb-3"><i class="bi bi-ticket-detailed fs-4"></i></div>
+              <h3 class="h5 fw-bold">Gestión de Tickets</h3>
+              <p class="text-muted mb-0">Creación, clasificación por prioridad y seguimiento de incidencias técnicas con historial de estados.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 card-hover border-0 shadow-sm">
+            <div class="card-body p-4">
+              <div class="icon-box bg-success-subtle text-success mb-3"><i class="bi bi-people fs-4"></i></div>
+              <h3 class="h5 fw-bold">Asignación de Técnicos</h3>
+              <p class="text-muted mb-0">Distribución inteligente de carga operativa según especialidad, disponibilidad y nivel de urgencia.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card h-100 card-hover border-0 shadow-sm">
+            <div class="card-body p-4">
+              <div class="icon-box bg-primary-subtle text-primary mb-3"><i class="bi bi-bar-chart-line fs-4"></i></div>
+              <h3 class="h5 fw-bold">Reportes y Trazabilidad</h3>
+              <p class="text-muted mb-0">Tablero administrativo con filtros dinámicos, paginación y métricas de cumplimiento en tiempo real.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario de Solicitud Rápida (RF-01) -->
+  <section id="solicitud" class="py-5 bg-light-custom">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div class="card border-0 shadow-sm p-4 p-md-5">
+            <h2 class="h4 fw-bold mb-2">Registrar Nueva Solicitud de Servicio</h2>
+            <p class="text-muted mb-4">Completa los datos para generar una orden de atención técnica (RF-01).</p>
+            <form id="publicRequestForm" class="needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="clientName" class="form-label fw-semibold">Nombre o Empresa *</label>
+                  <input type="text" class="form-control touch-target" id="clientName" placeholder="Ej. Comercializadora Caribe S.A.S." required>
+                  <div class="invalid-feedback">Por favor ingresa el nombre del solicitante.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="clientEmail" class="form-label fw-semibold">Correo Electrónico *</label>
+                  <input type="email" class="form-control touch-target" id="clientEmail" placeholder="contacto@empresa.com.co" required>
+                  <div class="invalid-feedback">Ingresa un correo electrónico válido.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="serviceCategory" class="form-label fw-semibold">Tipo de Servicio *</label>
+                  <select class="form-select touch-target" id="serviceCategory" required>
+                    <option value="">Selecciona una categoría...</option>
+                    <option value="Soporte Infraestructura">Soporte de Infraestructura y Redes</option>
+                    <option value="Mantenimiento Software">Mantenimiento de Software</option>
+                    <option value="Base de Datos">Administración de Base de Datos</option>
+                    <option value="Climatización">Mantenimiento de Climatización</option>
+                  </select>
+                  <div class="invalid-feedback">Selecciona una categoría de servicio.</div>
+                </div>
+                <div class="col-md-6">
+                  <label for="servicePriority" class="form-label fw-semibold">Prioridad *</label>
+                  <select class="form-select touch-target" id="servicePriority" required>
+                    <option value="Media">Media</option>
+                    <option value="Alta">Alta</option>
+                    <option value="Baja">Baja</option>
+                  </select>
+                </div>
+                <div class="col-12">
+                  <label for="serviceDesc" class="form-label fw-semibold">Descripción del Requerimiento *</label>
+                  <textarea class="form-control" id="serviceDesc" rows="3" placeholder="Describe brevemente el incidente o solicitud..." required></textarea>
+                  <div class="invalid-feedback">La descripción del requerimiento es obligatoria.</div>
+                </div>
+                <div class="col-12 mt-4">
+                  <button type="submit" class="btn btn-primary-custom touch-target px-4 fw-semibold">
+                    <i class="bi bi-send me-2"></i>Enviar Solicitud
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Toast de Notificación -->
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="liveToast" class="toast align-items-center text-bg-success border-0" role="alert" aria-live="assertive" aria-atomic="true">
+      <div class="d-flex">
+        <div class="toast-body" id="toastMessage">Solicitud registrada correctamente.</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-dark text-white py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <small>&copy; 2026 SIGS - Sistema Integrador de Gestión de Servicios | ADSO SENA - Ficha 3235898</small>
+      <small class="text-secondary">Desarrollado por Juan Aparicio Durango</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="src/js/app.js"></script>
+</body>
+</html>
