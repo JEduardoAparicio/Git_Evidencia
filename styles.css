@@ -1,0 +1,179 @@
+/* =========================================================
+   SIGS - Sistema Integrador de Gestión de Servicios
+   Estilos base (GA6-220501096-AA4-EV03)
+   Aprendiz: Juan Aparicio Durango
+   ========================================================= */
+
+:root {
+  --sigs-primary: #0056B3;
+  --sigs-primary-dark: #003d82;
+  --sigs-success: #28A745;
+  --sigs-warning: #ffc107;
+  --sigs-danger: #dc3545;
+  --sigs-bg-light: #F8F9FA;
+  --sigs-text-dark: #212529;
+  --sigs-font-heading: 'Roboto', sans-serif;
+  --sigs-font-body: 'Open Sans', sans-serif;
+  --sigs-radius: 0.5rem;
+  --sigs-shadow: 0 0.5rem 1rem rgba(0, 61, 130, 0.12);
+}
+
+/* Tipografía y base */
+body {
+  font-family: var(--sigs-font-body);
+  background-color: var(--sigs-bg-light);
+  color: var(--sigs-text-dark);
+  line-height: 1.5;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: var(--sigs-font-heading);
+}
+
+/* Utilidades de color institucional */
+.bg-primary-custom {
+  background-color: var(--sigs-primary) !important;
+}
+
+.bg-primary-dark {
+  background-color: var(--sigs-primary-dark) !important;
+}
+
+.bg-light-custom {
+  background-color: var(--sigs-bg-light) !important;
+}
+
+.bg-success-custom {
+  background-color: var(--sigs-success) !important;
+}
+
+.text-primary {
+  color: var(--sigs-primary) !important;
+}
+
+/* Botones */
+.btn-primary-custom,
+.btn-sigs-primary {
+  background-color: var(--sigs-primary);
+  border-color: var(--sigs-primary);
+  color: #ffffff;
+  min-height: 44px;
+  font-weight: 600;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.btn-primary-custom:hover,
+.btn-primary-custom:focus,
+.btn-sigs-primary:hover,
+.btn-sigs-primary:focus {
+  background-color: var(--sigs-primary-dark);
+  border-color: var(--sigs-primary-dark);
+  color: #ffffff;
+}
+
+.btn-outline-primary {
+  min-height: 44px;
+}
+
+/* Targets táctiles (usabilidad móvil WCAG) */
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Cards de servicio */
+.service-card,
+.card-hover {
+  border: 1px solid rgba(33, 37, 41, 0.12);
+  border-radius: var(--sigs-radius);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-card:hover,
+.card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--sigs-shadow);
+}
+
+/* Hero */
+.hero-section {
+  background: linear-gradient(135deg, #f0f7ff 0%, #ffffff 100%);
+}
+
+/* Icon boxes */
+.icon-box {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.75rem;
+}
+
+/* Sidebar */
+.sidebar-panel {
+  min-height: calc(100vh - 56px);
+}
+
+/* Tabla responsiva */
+.table-responsive-stack td,
+.table-responsive-stack th {
+  min-height: 44px;
+  vertical-align: middle;
+}
+
+/* Badges de estado */
+.badge-estado-pendiente {
+  background-color: var(--sigs-warning);
+  color: #212529;
+}
+
+.badge-estado-proceso {
+  background-color: var(--sigs-primary);
+  color: #fff;
+}
+
+.badge-estado-completado {
+  background-color: var(--sigs-success);
+  color: #fff;
+}
+
+/* Formularios */
+.form-control,
+.form-select {
+  min-height: 44px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--sigs-primary);
+  box-shadow: 0 0 0 0.25rem rgba(0, 86, 179, 0.25);
+}
+
+/* Media queries */
+@media (max-width: 1199px) {
+  .sidebar-panel {
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .table-responsive-stack td,
+  .table-responsive-stack th {
+    min-height: 44px;
+    vertical-align: middle;
+  }
+
+  .hero-section h1 {
+    font-size: 1.75rem;
+  }
+}
+
+/* Utilidades adicionales */
+.shadow-sm-custom {
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.rounded-sigs {
+  border-radius: var(--sigs-radius);
+}
